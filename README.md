@@ -24,3 +24,7 @@ Open http://127.0.0.1:5000 in a browser.
 - `models/chatbot.joblib`: trained model
 - `outputs/accuracy.txt`: test results
 - `outputs/confusion_matrix.png`: confusion matrix
+
+## screenshot
+<img width="1920" height="1014" alt="screenshot" src="https://github.com/user-attachments/assets/ae4f5cac-f539-4374-8d25-fdfcbedb4e3e" />
+
