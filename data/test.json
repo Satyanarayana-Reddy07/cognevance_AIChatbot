@@ -1,0 +1,230 @@
+[
+  {
+    "text": "hello there",
+    "tag": "greeting"
+  },
+  {
+    "text": "hey bot",
+    "tag": "greeting"
+  },
+  {
+    "text": "morning",
+    "tag": "greeting"
+  },
+  {
+    "text": "ok bye",
+    "tag": "goodbye"
+  },
+  {
+    "text": "see ya later",
+    "tag": "goodbye"
+  },
+  {
+    "text": "goodbye bot",
+    "tag": "goodbye"
+  },
+  {
+    "text": "thank you very much",
+    "tag": "thanks"
+  },
+  {
+    "text": "thanks bro",
+    "tag": "thanks"
+  },
+  {
+    "text": "that helped a lot",
+    "tag": "thanks"
+  },
+  {
+    "text": "may i know your name",
+    "tag": "bot_identity"
+  },
+  {
+    "text": "are you a real person",
+    "tag": "bot_identity"
+  },
+  {
+    "text": "introduce yourself",
+    "tag": "bot_identity"
+  },
+  {
+    "text": "what questions can i ask you",
+    "tag": "help"
+  },
+  {
+    "text": "how do you help",
+    "tag": "help"
+  },
+  {
+    "text": "tell me your topics",
+    "tag": "help"
+  },
+  {
+    "text": "could you define ai",
+    "tag": "ai"
+  },
+  {
+    "text": "i want to know about artificial intelligence",
+    "tag": "ai"
+  },
+  {
+    "text": "what exactly is ai",
+    "tag": "ai"
+  },
+  {
+    "text": "could you explain machine learning",
+    "tag": "ml"
+  },
+  {
+    "text": "how do machines learn from data",
+    "tag": "ml"
+  },
+  {
+    "text": "i want to learn about ml",
+    "tag": "ml"
+  },
+  {
+    "text": "could you explain deep learning",
+    "tag": "deep_learning"
+  },
+  {
+    "text": "what do you mean by deep learning",
+    "tag": "deep_learning"
+  },
+  {
+    "text": "i want to know about dl",
+    "tag": "deep_learning"
+  },
+  {
+    "text": "how does a neural net work",
+    "tag": "neural_network"
+  },
+  {
+    "text": "could you explain neural networks to me",
+    "tag": "neural_network"
+  },
+  {
+    "text": "what is a neuron in a network",
+    "tag": "neural_network"
+  },
+  {
+    "text": "could you explain nlp",
+    "tag": "nlp"
+  },
+  {
+    "text": "where is natural language processing used",
+    "tag": "nlp"
+  },
+  {
+    "text": "how can a computer understand text",
+    "tag": "nlp"
+  },
+  {
+    "text": "could you explain supervised learning",
+    "tag": "supervised"
+  },
+  {
+    "text": "which learning uses labeled examples",
+    "tag": "supervised"
+  },
+  {
+    "text": "give supervised learning examples",
+    "tag": "supervised"
+  },
+  {
+    "text": "could you explain unsupervised learning",
+    "tag": "unsupervised"
+  },
+  {
+    "text": "which learning uses unlabeled data",
+    "tag": "unsupervised"
+  },
+  {
+    "text": "give clustering examples",
+    "tag": "unsupervised"
+  },
+  {
+    "text": "could you explain rl",
+    "tag": "reinforcement"
+  },
+  {
+    "text": "which learning uses rewards",
+    "tag": "reinforcement"
+  },
+  {
+    "text": "how does an agent learn from penalties",
+    "tag": "reinforcement"
+  },
+  {
+    "text": "why does my model fail on new data",
+    "tag": "overfitting"
+  },
+  {
+    "text": "ways to stop overfitting",
+    "tag": "overfitting"
+  },
+  {
+    "text": "good training accuracy but poor test accuracy",
+    "tag": "overfitting"
+  },
+  {
+    "text": "which website has datasets",
+    "tag": "dataset"
+  },
+  {
+    "text": "i am looking for free data",
+    "tag": "dataset"
+  },
+  {
+    "text": "can you suggest data sources",
+    "tag": "dataset"
+  },
+  {
+    "text": "how do i clean my dataset",
+    "tag": "preprocessing"
+  },
+  {
+    "text": "what to do with missing data",
+    "tag": "preprocessing"
+  },
+  {
+    "text": "steps to preprocess data",
+    "tag": "preprocessing"
+  },
+  {
+    "text": "how can i check my model quality",
+    "tag": "metrics"
+  },
+  {
+    "text": "define precision",
+    "tag": "metrics"
+  },
+  {
+    "text": "what does recall mean",
+    "tag": "metrics"
+  },
+  {
+    "text": "which programming language should i use for ai",
+    "tag": "python"
+  },
+  {
+    "text": "best libraries in python",
+    "tag": "python"
+  },
+  {
+    "text": "why do people use python",
+    "tag": "python"
+  },
+  {
+    "text": "i am new to ai, how do i start",
+    "tag": "roadmap"
+  },
+  {
+    "text": "what should a beginner learn first",
+    "tag": "roadmap"
+  },
+  {
+    "text": "give me an ml roadmap",
+    "tag": "roadmap"
+  }
+]

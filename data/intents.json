@@ -1,0 +1,308 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "hi there",
+        "hello bot",
+        "hey there",
+        "greetings",
+        "good afternoon"
+      ],
+      "response": "Hello! Ask me anything about AI and Machine Learning basics."
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "bye bye",
+        "talk to you later",
+        "exit",
+        "quit",
+        "good night",
+        "catch you later"
+      ],
+      "response": "Goodbye! Happy learning."
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "thank you so much",
+        "that was helpful",
+        "great thanks",
+        "appreciate it",
+        "many thanks",
+        "thanks for the help",
+        "nice, thank you"
+      ],
+      "response": "You're welcome!"
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "what is your name",
+        "are you a bot",
+        "are you human",
+        "tell me about yourself",
+        "who made you",
+        "your name please",
+        "what should i call you",
+        "are you a robot"
+      ],
+      "response": "I am an AI/ML study assistant built with Python, NLTK and scikit-learn."
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "what can you do",
+        "how can you help me",
+        "what can i ask",
+        "which topics do you know",
+        "i need help",
+        "show me the topics",
+        "what do you know",
+        "can you help me",
+        "list your features"
+      ],
+      "response": "I can explain AI, ML, deep learning, NLP, types of learning, overfitting, datasets, evaluation metrics, Python and more."
+    },
+    {
+      "tag": "ai",
+      "patterns": [
+        "what is ai",
+        "what is artificial intelligence",
+        "define artificial intelligence",
+        "explain ai",
+        "meaning of ai",
+        "tell me about artificial intelligence",
+        "ai definition",
+        "can you explain artificial intelligence",
+        "what does ai mean",
+        "describe ai"
+      ],
+      "response": "Artificial Intelligence is the field of building systems that do tasks which normally need human intelligence, such as understanding language or making decisions."
+    },
+    {
+      "tag": "ml",
+      "patterns": [
+        "what is machine learning",
+        "define machine learning",
+        "explain ml",
+        "what is ml",
+        "meaning of machine learning",
+        "tell me about machine learning",
+        "ml definition",
+        "how does machine learning work",
+        "describe machine learning",
+        "what does ml mean"
+      ],
+      "response": "Machine Learning is a part of AI where a model learns patterns from data instead of following hand-written rules."
+    },
+    {
+      "tag": "deep_learning",
+      "patterns": [
+        "what is deep learning",
+        "explain deep learning",
+        "define deep learning",
+        "tell me about deep learning",
+        "meaning of deep learning",
+        "what is dl",
+        "how does deep learning work",
+        "deep learning definition",
+        "describe deep learning",
+        "what are deep models"
+      ],
+      "response": "Deep Learning is machine learning that uses neural networks with many layers. It works well for images, audio and text."
+    },
+    {
+      "tag": "neural_network",
+      "patterns": [
+        "what is a neural network",
+        "explain neural networks",
+        "define neural network",
+        "how do neural networks work",
+        "tell me about neural networks",
+        "what is ann",
+        "what are neurons and layers",
+        "meaning of neural net",
+        "describe a neural network",
+        "what is artificial neural network"
+      ],
+      "response": "A neural network is a model made of connected layers of units. Each connection has a weight that is adjusted during training."
+    },
+    {
+      "tag": "nlp",
+      "patterns": [
+        "what is nlp",
+        "explain nlp",
+        "what is natural language processing",
+        "define nlp",
+        "tell me about natural language processing",
+        "how do computers understand language",
+        "meaning of nlp",
+        "nlp definition",
+        "applications of nlp",
+        "describe natural language processing"
+      ],
+      "response": "Natural Language Processing (NLP) helps computers understand and generate human language, for example in translation and chatbots."
+    },
+    {
+      "tag": "supervised",
+      "patterns": [
+        "what is supervised learning",
+        "explain supervised learning",
+        "define supervised learning",
+        "learning with labelled data",
+        "example of supervised learning",
+        "tell me about supervised learning",
+        "meaning of supervised learning",
+        "what is classification and regression",
+        "supervised machine learning",
+        "how does supervised learning work"
+      ],
+      "response": "Supervised learning trains a model on labelled data, where each example has a known answer. Examples: classification and regression."
+    },
+    {
+      "tag": "unsupervised",
+      "patterns": [
+        "what is unsupervised learning",
+        "explain unsupervised learning",
+        "define unsupervised learning",
+        "learning without labels",
+        "example of unsupervised learning",
+        "what is clustering",
+        "meaning of unsupervised learning",
+        "tell me about unsupervised learning",
+        "unsupervised machine learning",
+        "how does clustering work"
+      ],
+      "response": "Unsupervised learning finds patterns in data without labels, for example clustering customers into groups."
+    },
+    {
+      "tag": "reinforcement",
+      "patterns": [
+        "what is reinforcement learning",
+        "explain reinforcement learning",
+        "define reinforcement learning",
+        "learning with rewards",
+        "what is an agent in rl",
+        "tell me about reinforcement learning",
+        "what is rl",
+        "reward and penalty learning",
+        "meaning of reinforcement learning",
+        "how does reinforcement learning work"
+      ],
+      "response": "In reinforcement learning an agent learns by taking actions and receiving rewards or penalties."
+    },
+    {
+      "tag": "overfitting",
+      "patterns": [
+        "what is overfitting",
+        "explain overfitting",
+        "how to avoid overfitting",
+        "define overfitting",
+        "how to reduce overfitting",
+        "my model memorizes the training data",
+        "model performs badly on test data",
+        "what causes overfitting",
+        "tell me about overfitting",
+        "how to prevent overfitting"
+      ],
+      "response": "Overfitting means a model memorises the training data and performs poorly on new data. More data, regularisation and cross-validation help."
+    },
+    {
+      "tag": "dataset",
+      "patterns": [
+        "where can i find datasets",
+        "how to get data for my project",
+        "suggest a dataset",
+        "free datasets",
+        "where to download data",
+        "dataset websites",
+        "i need a dataset",
+        "best sites for datasets",
+        "give me some data sources",
+        "where is training data available"
+      ],
+      "response": "You can find free datasets on Kaggle, the UCI Machine Learning Repository and GroupLens (MovieLens)."
+    },
+    {
+      "tag": "preprocessing",
+      "patterns": [
+        "what is data preprocessing",
+        "explain data cleaning",
+        "how to clean data",
+        "what is preprocessing",
+        "how to handle missing values",
+        "remove duplicates from data",
+        "data preparation steps",
+        "tell me about data preprocessing",
+        "why preprocess data",
+        "how to prepare data for training"
+      ],
+      "response": "Data preprocessing means cleaning data before training: removing duplicates, handling missing values, encoding and scaling."
+    },
+    {
+      "tag": "metrics",
+      "patterns": [
+        "what are evaluation metrics",
+        "how to measure model performance",
+        "what is accuracy",
+        "what is precision and recall",
+        "explain f1 score",
+        "how to evaluate a model",
+        "what is rmse",
+        "model performance measures",
+        "how good is my model",
+        "which metric should i use"
+      ],
+      "response": "Common metrics are accuracy, precision, recall and F1-score for classification, and MAE or RMSE for regression."
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "why python for ai",
+        "what is python",
+        "which language is best for machine learning",
+        "python libraries for ml",
+        "tell me about python",
+        "is python good for ai",
+        "what libraries should i learn",
+        "programming language for data science",
+        "why is python popular",
+        "name some ml libraries"
+      ],
+      "response": "Python is popular in AI/ML because it is simple and has libraries such as NumPy, pandas, scikit-learn and TensorFlow."
+    },
+    {
+      "tag": "roadmap",
+      "patterns": [
+        "how to learn machine learning",
+        "how do i start with ai",
+        "roadmap for ml",
+        "where should i begin",
+        "how to become an ml engineer",
+        "learning path for ai",
+        "i am a beginner, what should i study",
+        "steps to learn ai",
+        "how to get started in data science",
+        "suggest a study plan"
+      ],
+      "response": "Start with Python, then basic statistics, pandas and scikit-learn. Build small projects before moving to deep learning."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Intents: 19, training sentences: 190, test sentences: 57
+Basic (TF-IDF words) accuracy: 0.860
+Improved (stemming + n-grams) accuracy: 0.895
+
+Wrong predictions:
+  'i want to learn about ml' expected ml, got roadmap
+  'i want to know about dl' expected deep_learning, got help
+  'which learning uses labeled examples' expected supervised, got unsupervised
+  'which learning uses unlabeled data' expected unsupervised, got metrics
+  'good training accuracy but poor test accuracy' expected overfitting, got metrics
+  'how do i clean my dataset' expected preprocessing, got dataset
